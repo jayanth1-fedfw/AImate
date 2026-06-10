@@ -1,0 +1,17 @@
+{
+  "name": "ai-mate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI mate: a free local desktop AI avatar app with Electron, FastAPI, Ollama, TTS, Three.js, and lip sync fallbacks.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "backend": "node scripts/start-backend.js"
+  },
+  "dependencies": {
+    "electron": "^31.7.7",
+    "three": "^0.166.1"
+  },
+  "devDependencies": {}
+}

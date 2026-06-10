@@ -1,0 +1,7 @@
+node_modules/
+backend/.venv/
+backend/.env
+backend/output/
+frontend/avatar.glb
+**/__pycache__/
+*.pyc

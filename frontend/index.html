@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI mate</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../node_modules/three/build/three.module.js",
+          "three/addons/": "../node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="stage" aria-label="AI avatar stage">
+        <canvas id="avatar-canvas"></canvas>
+        <div id="photo-character" class="photo-character calm" aria-hidden="true">
+          <div class="photo-frame">
+            <img src="./assets/jayanth-ai-character.jpeg" alt="" />
+            <span id="photo-mouth" class="photo-mouth"></span>
+            <span class="scan-line"></span>
+          </div>
+          <div class="character-label">
+            <strong>AI mate</strong>
+            <span id="character-mode">Real image avatar</span>
+          </div>
+        </div>
+        <div class="status-strip">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">Starting AI mate</span>
+        </div>
+      </section>
+
+      <aside class="chat-panel" aria-label="Conversation">
+        <header>
+          <p class="eyebrow">Local desktop AI</p>
+          <h1>AI mate</h1>
+        </header>
+
+        <section id="visual-panel" class="visual-panel" aria-live="polite">
+          <div class="visual-head">
+            <span id="visual-intent" class="intent-pill">Ready</span>
+            <span id="visual-mood" class="mood-dot">Calm</span>
+          </div>
+          <h2 id="visual-title">Ask anything</h2>
+          <p id="visual-summary">AI mate will answer, speak, animate, and turn the response into a clear visual task map.</p>
+          <div id="visual-highlights" class="highlight-row"></div>
+          <ol id="visual-steps" class="visual-steps"></ol>
+        </section>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="chat-form" class="composer">
+          <textarea id="message-input" rows="3" placeholder="Ask the avatar something..." required></textarea>
+          <button id="send-button" type="submit">Send</button>
+        </form>
+      </aside>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
